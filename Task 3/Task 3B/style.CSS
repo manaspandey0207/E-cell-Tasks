@@ -1,0 +1,18 @@
+.Page {
+
+    background-color: rgb(26, 24, 24);
+    margin: 10px;
+    padding: 10px;
+    border: 10px palegreen;
+}
+
+.heading {
+
+    text-align: center;
+    color: greenyellow;
+}
+
+.body {
+    color: greenyellow;
+    text-align: center;
+}
